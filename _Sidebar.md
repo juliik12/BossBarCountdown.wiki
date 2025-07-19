@@ -1,8 +1,7 @@
-## 📄 Wiki Pages
+# 📚 BossBarCountdown Documentation Sidebar
 
-- [Installation](Installation)  
-- [Commands](Commands)  
-- [Permissions](Permissions)  
-- [Configuration](Configuration)  
-- [Localization](Localization)  
-- [Troubleshooting](Troubleshooting)
+- [🏠 Home](Home.md)
+- [⚙️ Configuration](Configuration.md)
+- [💬 Localization / Translations](Localization.md)
+- [❌ Troubleshooting](Troubleshooting.md)
+- [🛠️ Commands](Commands.md)
