@@ -1,10 +1,10 @@
 # 📚 BossBarCountdown Documentation
 
-- [🏠 Home](Home.md)
-- [⚙️ Configuration](Configuration.md)
-- [💬 Localization / Translations](Localization.md)
+- [🏠 Home](Home)
+- [⚙️ Configuration](Configuration)
+- [💬 Localization / Translations](Localization)
 - [❌ Troubleshooting](Troubleshooting)
-- [🛠️ Commands](Commands.md)
+- [🛠️ Commands](Commands)
 
 
 
