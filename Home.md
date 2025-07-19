@@ -12,8 +12,6 @@ Advanced countdown BossBar plugin with customizable end actions, placeholder sup
 
 ## 📄 Wiki Pages
 
-# 📚 BossBarCountdown Documentation Sidebar
-
 - [🏠 Home](Home.md)
 - [⚙️ Configuration](Configuration.md)
 - [💬 Localization / Translations](Localization.md)
