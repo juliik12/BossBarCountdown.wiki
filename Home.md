@@ -16,6 +16,5 @@ Advanced countdown BossBar plugin with customizable end actions, placeholder sup
 - [Commands](Commands)  
 - [Permissions](Permissions)  
 - [Configuration](Configuration)  
-- [End Actions](EndActions)  
 - [Localization](Localization)  
 - [Troubleshooting](Troubleshooting)
